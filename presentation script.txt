@@ -1,0 +1,35 @@
+Slide 1 – Introduction
+
+"Good morning everyone. My name is Astha Ranjan. Today I am going to present my Shop Talk on the topic 'Ethical Hacking'. Let's begin."
+
+Slide 2 – What is Ethical Hacking?
+
+"Ethical hacking means finding security problems in a computer system with the owner's permission. It is also called penetration testing or white-hat hacking. The main goal is to find and fix weaknesses before hackers can attack."
+
+Slide 3 – Types of Hackers
+
+"There are four main types of hackers. White Hat hackers work legally to improve security. Black Hat hackers hack illegally for personal gain. Grey Hat hackers may hack without permission but usually report the problem. Script Kiddies are beginners who use ready-made hacking tools."
+
+Slide 4 – Why is it Important?
+
+"Ethical hacking is important because it helps protect personal and business data. It finds security weaknesses, prevents cyber attacks, reduces financial losses, and builds customer trust."
+
+Slide 5 – Five Phases of Ethical Hacking
+
+"Ethical hacking has five phases. First is Reconnaissance, where information is collected. Second is Scanning, where vulnerabilities are found. Third is Gaining Access. Fourth is Maintaining Access to test security. Finally, Reporting, where all findings and solutions are shared."
+
+Slide 6 – Popular Hacking Tools
+
+"Ethical hackers use different tools like network scanners, password crackers, traffic analyzers, web security testing tools, exploitation frameworks, and security testing operating systems."
+
+Slide 7 – Common Attack Techniques
+
+"Some common cyber attacks are SQL Injection, Phishing, Man-in-the-Middle attack, DoS or DDoS attack, Cross-Site Scripting, and Social Engineering. Ethical hackers study these attacks to help prevent them."
+
+Slide 8 – Legal and Ethical Framework
+
+"Ethical hacking should always be done legally. In India, the IT Act 2000 punishes unauthorized hacking. Ethical hackers must always take written permission, work within the allowed scope, and report all security issues honestly."
+
+Slide 9 – Conclusion
+
+"In conclusion, ethical hacking helps make computer systems safer by finding and fixing security problems before attackers can exploit them. Thank you for listening. Do you have any questions?"
